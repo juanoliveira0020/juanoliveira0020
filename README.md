@@ -10,21 +10,30 @@
 
 <h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/user-male-circle.png" valign="middle"/> Sobre mim</h2>
 
-<img align="left" width="130" src="https://github.com/user-attachments/assets/4ceed9cf-4c59-4992-b2c2-988d3d006430" />
+<table>
+<tr>
+<td width="150" valign="top" align="center">
+  <img width="130" src="https://github.com/user-attachments/assets/4ceed9cf-4c59-4992-b2c2-988d3d006430" />
+</td>
+<td valign="middle">
 
+**Desenvolvedor Full Stack** 💻
 
-**Ei, eu sou o Juan!** 👋🏻
+Técnico em Desenvolvimento de Sistemas pela Escola Técnica Senai Suíço-Brasileira (São Paulo - SP), com foco em desenvolvimento Full Stack. Tenho experiência prática em Front-End e Back-End, unindo lógica de programação sólida a um olhar atento para design e experiência do usuário.
 
-Formado em técnico em **Desenvolvimento de Sistemas** pela Escola Técnica Senai Suíço-Brasileira, em São Paulo - SP. Vivo entre Back-End, Front-End e um pouco de design, sempre tentando entender por que o CSS quebrou de novo. Fora do código, estou testando algum framework novo só pra ver até onde ele aguenta, ou aprendendo alguma ferramenta que provavelmente vou esquecer em 2 semanas.
+Estou sempre explorando novas tecnologias e frameworks, buscando aplicar boas práticas de desenvolvimento em projetos reais e evoluir constantemente como profissional.
 
-<br clear="left"/>
+</td>
+</tr>
+</table>
 
 ---
 
-### Top Projects 
+### Top Projects
 
-<img align="right" width="100" src="https://github.com/user-attachments/assets/bc70073e-dc04-4aeb-804e-e7f3dbbc4712" />
-
+<table>
+<tr>
+<td valign="middle">
 
 <img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `OSG-Mobile` — app do Online Study Group, JavaScript.
 <img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `Vanguard-web` — front-end web do projeto Vanguard.
@@ -33,7 +42,12 @@ Formado em técnico em **Desenvolvimento de Sistemas** pela Escola Técnica Sena
 <img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `Husky-em-React` — estudos e experimentos com React.
 <img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `storybook` — repositório de estudos com Storybook.
 
-<br clear="right"/>
+</td>
+<td width="120" valign="top" align="center">
+  <img width="100" src="https://github.com/user-attachments/assets/bc70073e-dc04-4aeb-804e-e7f3dbbc4712" />
+</td>
+</tr>
+</table>
 
 ---
 
