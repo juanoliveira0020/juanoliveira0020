@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/83/17/7e/83177eace643e8d6b6e5e257bafb43d7.gif" width="100%" />
+  <img src="https://i.pinimg.com/originals/83/17/7e/83177eace643e8d6b6e5e257bafb43d7.gif" width="100%" height="300" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/github/followers/juanoliveira0020?label=FOLLOWERS&style=for-the-badge&color=3457D5&labelColor=000000" />
 </p>
 
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/user-male-circle.png" valign="middle"/> Know About Me</h2>
+<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/user-male-circle.png" valign="middle"/> Sobre mim</h2>
 
 <img align="left" width="130" src="https://github.com/user-attachments/assets/4ceed9cf-4c59-4992-b2c2-988d3d006430" />
 
@@ -21,7 +21,7 @@ Formado em técnico em **Desenvolvimento de Sistemas** pela Escola Técnica Sena
 
 ---
 
-### Top Projects (feitos pra aprender fazendo)
+### Top Projects 
 
 <img align="right" width="100" src="https://github.com/user-attachments/assets/bc70073e-dc04-4aeb-804e-e7f3dbbc4712" />
 
@@ -45,7 +45,7 @@ Formado em técnico em **Desenvolvimento de Sistemas** pela Escola Técnica Sena
 
 ---
 
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/link--v1.png" valign="middle"/> Connect</h2>
+<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/link--v1.png" valign="middle"/> Contatos</h2>
 
 <p align="center">
   <a href="https://github.com/juanoliveira0020"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=3457D5" /></a>
@@ -59,7 +59,7 @@ Formado em técnico em **Desenvolvimento de Sistemas** pela Escola Técnica Sena
 
 ---
 
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/combo-chart--v1.png" valign="middle"/> Contribution</h2>
+<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/combo-chart--v1.png" valign="middle"/> Contribuições</h2>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=juanoliveira0020&background=000000&border=3457D5&ring=3457D5&fire=3457D5&currStreakLabel=3457D5" />
