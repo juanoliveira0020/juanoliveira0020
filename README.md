@@ -5,11 +5,12 @@
 <br>
 
 <a href="https://juanoliveira0020.github.io/JuanOliveira/">
-  <img src="assets/cta.png" alt="Enter the experience: abrir o portfólio" width="520">
+  <img src="assets/cta.png" alt="Enter the experience: abrir o portfólio" width="620">
 </a>
 
 </div>
 
+<br>
 <br>
 
 <p align="center"><img src="assets/h-sobre.jpg" alt="Sobre" width="100%"></p>
@@ -23,6 +24,13 @@ Técnico em Desenvolvimento de Sistemas pela Escola Técnica Senai Suíço-Brasi
 Tenho experiência prática em Front-End e Back-End, unindo lógica de programação sólida a um olhar atento para design e experiência do usuário. Estou sempre explorando novas tecnologias e frameworks, buscando aplicar boas práticas de desenvolvimento em projetos reais e evoluir constantemente como profissional.
 
 <br clear="right">
+
+<br>
+
+<img src="assets/ficha.jpg" alt="Ficha do caso. Nome: Juan Oliveira. Função: Full Stack Developer e Designer. Formação: Técnico em Desenvolvimento de Sistemas. Escola: Escola Técnica Senai Suíço-Brasileira. Em curso: Design Gráfico. Base: São Paulo - SP." width="100%">
+
+<br>
+<br>
 
 <p align="center"><img src="assets/h-casos.jpg" alt="Casos" width="100%"></p>
 
@@ -61,6 +69,7 @@ Estudos e experimentos com React e Storybook. **Storybook, Husky, React.**
 Repositórios: [storybook](https://github.com/juanoliveira0020/storybook) e [husky-em-react](https://github.com/juanoliveira0020/husky-em-react).
 
 <br>
+<br>
 
 <p align="center"><img src="assets/h-skills.jpg" alt="Skills" width="100%"></p>
 
@@ -72,6 +81,7 @@ Repositórios: [storybook](https://github.com/juanoliveira0020/storybook) e [hus
   <img src="assets/sk-ferramentas.jpg" alt="Ferramentas: Git, GitHub, VS Code, IntelliJ IDEA, Eclipse, Storybook, ESLint, Husky, Vitest" width="400">
 </p>
 
+<br>
 <br>
 
 <p align="center"><img src="assets/h-contato.jpg" alt="Contato" width="100%"></p>
