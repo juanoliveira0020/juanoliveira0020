@@ -1,84 +1,93 @@
-<p align="center">
-  <img src="https://i.pinimg.com/originals/83/17/7e/83177eace643e8d6b6e5e257bafb43d7.gif" width="100%" height="300" />
-</p>
+<div align="center">
+
+<img src="assets/banner.jpg" alt="Juan Oliveira, Full Stack Developer & Designer. Entre lógica e estética, construo experiências digitais." width="100%">
+
+<br>
+
+<a href="https://juanoliveira0020.github.io/JuanOliveira/">
+  <img src="assets/cta.png" alt="Enter the experience: abrir o portfólio" width="520">
+</a>
+
+</div>
+
+<br>
+
+<p align="center"><img src="assets/h-sobre.jpg" alt="Sobre" width="100%"></p>
+
+
+
+**Desenvolvedor Full Stack.**
+
+Técnico em Desenvolvimento de Sistemas pela Escola Técnica Senai Suíço-Brasileira (São Paulo - SP), com foco em desenvolvimento Full Stack, e atualmente cursando Design Gráfico.
+
+Tenho experiência prática em Front-End e Back-End, unindo lógica de programação sólida a um olhar atento para design e experiência do usuário. Estou sempre explorando novas tecnologias e frameworks, buscando aplicar boas práticas de desenvolvimento em projetos reais e evoluir constantemente como profissional.
+
+<br clear="right">
+
+<p align="center"><img src="assets/h-casos.jpg" alt="Casos" width="100%"></p>
+
+<a href="https://github.com/juanoliveira0020/Vanguard_Parking">
+  <img src="assets/case-vanguard.jpg" alt="Caso 001: Vanguard Parking. Estacionamento na palma da mão." width="100%">
+</a>
+
+Sistema de estacionamento com aplicativo mobile e front-end web. **React Native, React, Expo.**
+Repositórios: [Vanguard_Parking](https://github.com/juanoliveira0020/Vanguard_Parking) (mobile) e [vanguard-web](https://github.com/juanoliveira0020/vanguard-web) (web).
+
+<br>
+
+<a href="https://github.com/OSG-Online-Study-Group/OSG-Mobile">
+  <img src="assets/case-osg.jpg" alt="Caso 002: OSG Mobile. Online Study Group." width="100%">
+</a>
+
+Aplicativo do Online Study Group, com versão web em produção. **React Native, Firebase, Socket.IO.**
+Repositórios: [OSG-Mobile](https://github.com/OSG-Online-Study-Group/OSG-Mobile) e [OSG-Web-React](https://github.com/OSG-Online-Study-Group/OSG-Web-React), com a [versão web no ar](https://osg-online-study-group.github.io/OSG-Web-React/).
+
+<br>
+
+<a href="https://github.com/juanoliveira0020/Zenvy-web">
+  <img src="assets/case-zenvy.jpg" alt="Caso 003: Zenvy. Reservas para barbearias, salões e spas." width="100%">
+</a>
+
+Front-end web do projeto Zenvy. **React, Firebase.**
+Repositório: [Zenvy-web](https://github.com/juanoliveira0020/Zenvy-web).
+
+<br>
+
+<a href="https://github.com/juanoliveira0020/storybook">
+  <img src="assets/case-experiments.jpg" alt="Caso 004: Selected Experiments. Estudos que viraram método." width="100%">
+</a>
+
+Estudos e experimentos com React e Storybook. **Storybook, Husky, React.**
+Repositórios: [storybook](https://github.com/juanoliveira0020/storybook) e [husky-em-react](https://github.com/juanoliveira0020/husky-em-react).
+
+<br>
+
+<p align="center"><img src="assets/h-skills.jpg" alt="Skills" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/REPOSITORIES-24-3457D5?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/github/stars/juanoliveira0020?label=STARS&style=for-the-badge&color=3457D5&labelColor=000000" />
-  <img src="https://img.shields.io/github/followers/juanoliveira0020?label=FOLLOWERS&style=for-the-badge&color=3457D5&labelColor=000000" />
+  <img src="assets/sk-frontend.jpg" alt="Front-end: HTML, CSS, JavaScript, React, React Router, styled-components, Vite" width="400">
+  <img src="assets/sk-backend.jpg" alt="Back-end e dados: Java, MySQL, Firebase Auth, Firestore, Socket.IO, APIs REST" width="400">
+  <img src="assets/sk-mobile.jpg" alt="Mobile: React Native, Expo, React Navigation" width="400">
+  <img src="assets/sk-design.jpg" alt="Design: Figma, UI, interfaces responsivas, design gráfico (cursando)" width="400">
+  <img src="assets/sk-ferramentas.jpg" alt="Ferramentas: Git, GitHub, VS Code, IntelliJ IDEA, Eclipse, Storybook, ESLint, Husky, Vitest" width="400">
 </p>
 
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/user-male-circle.png" valign="middle"/> Sobre mim</h2>
+<br>
 
-<table>
-<tr>
-<td width="150" valign="top" align="center">
-  <img width="130" src="https://github.com/user-attachments/assets/4ceed9cf-4c59-4992-b2c2-988d3d006430" />
-</td>
-<td valign="middle">
-
-**Desenvolvedor Full Stack** 💻
-
-Técnico em Desenvolvimento de Sistemas pela Escola Técnica Senai Suíço-Brasileira (São Paulo - SP), com foco em desenvolvimento Full Stack. Tenho experiência prática em Front-End e Back-End, unindo lógica de programação sólida a um olhar atento para design e experiência do usuário.
-
-Estou sempre explorando novas tecnologias e frameworks, buscando aplicar boas práticas de desenvolvimento em projetos reais e evoluir constantemente como profissional.
-
-</td>
-</tr>
-</table>
-
----
-
-### Top Projects
-
-<table>
-<tr>
-<td valign="middle">
-
-<img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `OSG-Mobile` — app do Online Study Group, JavaScript.
-<img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `Vanguard-web` — front-end web do projeto Vanguard.
-<img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `Vanguard_Parking` — sistema de estacionamento Vanguard.
-<img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `Zenvy-web` — front-end web do projeto Zenvy.
-<img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `Husky-em-React` — estudos e experimentos com React.
-<img src="https://img.icons8.com/ios-filled/20/3457D5/source-code.png"/> `storybook` — repositório de estudos com Storybook.
-
-</td>
-<td width="120" valign="top" align="center">
-  <img width="100" src="https://github.com/user-attachments/assets/bc70073e-dc04-4aeb-804e-e7f3dbbc4712" />
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/settings.png" valign="middle"/> Skills</h2>
+<p align="center"><img src="assets/h-contato.jpg" alt="Contato" width="100%"></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,figma,react,js,java,mysql,git,github,vscode,idea,eclipse&theme=dark&perline=6" />
+  <a href="https://github.com/juanoliveira0020"><img src="assets/btn-github.png" alt="GitHub: juanoliveira0020" width="396"></a>
+  <a href="mailto:juanoliveira200741@gmail.com"><img src="assets/btn-email.png" alt="E-mail: juanoliveira200741@gmail.com" width="396"></a>
+  <a href="https://wa.me/5511963040814"><img src="assets/btn-whatsapp.png" alt="WhatsApp: (11) 96304-0814" width="396"></a>
+  <a href="https://instagram.com/juan.xzx__"><img src="assets/btn-instagram.png" alt="Instagram: @juan.xzx__" width="396"></a>
 </p>
 
----
+<br>
 
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/link--v1.png" valign="middle"/> Contatos</h2>
-
-<p align="center">
-  <a href="https://github.com/juanoliveira0020"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=3457D5" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=3457D5" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=3457D5" /></a>
-</p>
-
-> Código nunca está pronto. Só fica um pouco menos terrível com o tempo.
->
+> Código nunca está pronto. Só fica um pouco menos terrível com o tempo.<br>
 > Cada commit é só um pedido de desculpas pro meu eu do futuro.
 
----
+<br>
 
-<h2 align="center"><img src="https://img.icons8.com/ios-filled/26/3457D5/combo-chart--v1.png" valign="middle"/> Contribuições</h2>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=juanoliveira0020&background=000000&border=3457D5&ring=3457D5&fire=3457D5&currStreakLabel=3457D5" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juanoliveira0020&radius=16&bg_color=000000&color=3457D5&line=3457D5&point=FFFFFF&area=true&order=5" />
-</p>
+<img src="assets/footer.jpg" alt="Case closed. For now." width="100%">
